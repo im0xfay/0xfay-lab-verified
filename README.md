@@ -28,9 +28,17 @@ yang terbaca. Status HTTP 200 tidak pernah dipakai sebagai bukti.
 Dari 164 CVE, 40 bisa di-lab; 124 tidak (plugin premium / tanpa slug / non-WordPress).
 Itu batas struktural, bukan kegagalan alat.
 
+## Mulai dari sini: satu folder per CVE
+
+👉 **[`cves/`](cves/README.md)** — daftar semua CVE, tiap CVE punya README sendiri
+berisi status, kelas bug, bukti, prasyarat, dan cara reproduksi.
+
+Regenerate halaman: `python3 tools/gen_cve_pages.py`
+
 ## Isi repo
 
 ```
+cves/<CVE>/README.md               satu halaman per CVE (39 entri)
 REPORT.md                          laporan penuh (angka + bukti + bug harness)
 RESUME.md                          ringkasan status + catatan lab pass-4
 INDEX.json                         164 entri (cve, tier, lab_verified)
