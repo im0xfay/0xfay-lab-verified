@@ -1,0 +1,1514 @@
+[
+ {
+  "cve": "CVE-2020-36842",
+  "slug": "wpvivid-backuprestore",
+  "vers": [
+   "0.9.35"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2023-47668",
+  "slug": "restrict-content",
+  "vers": [
+   "3.2.7"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2023-51409",
+  "slug": "ai-engine",
+  "vers": [
+   "1.9.98"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-0235-PoC",
+  "slug": "eventon-lite",
+  "vers": [
+   "4.5.5",
+   "2.2.7"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10124-Poc",
+  "slug": "vayu-blocks",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10578",
+  "slug": "shell1",
+  "vers": [
+   "1.0.7",
+   "1.0.7"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10586-Poc",
+  "slug": "debug-tool",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10629",
+  "slug": "gpx-viewer",
+  "vers": [
+   "2.2.8"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10673",
+  "slug": "",
+  "vers": [
+   "1.5.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10674",
+  "slug": "",
+  "vers": [
+   "1.4.9",
+   "1.4.9",
+   "1.4.9."
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-10924-Exploit",
+  "slug": "really-simple-ssl",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-11972-PoC",
+  "slug": "hunk-companion",
+  "vers": [
+   "1.9.0",
+   "1.9.0",
+   "1.9.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-12209",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-12252",
+  "slug": "seo-beginner-auto-post",
+  "vers": [
+   "2.2.1",
+   "2.2.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-1247-PoC",
+  "slug": "post-saint",
+  "vers": [
+   "1.3.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-12542-PoC",
+  "slug": "linkid",
+  "vers": [
+   "0.1.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-12558-exploit",
+  "slug": "wp-base-booking-of-appointments-services-and-events",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-12849-Poc",
+  "slug": "error-log-viewer-wp",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-25092",
+  "slug": "woo-thank-you-page-nextmove-lite",
+  "vers": [
+   "2.17.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-2667-Poc",
+  "slug": "",
+  "vers": [
+   "0.1.0.22"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-30485",
+  "slug": "finale-woocommerce-sales-countdown-timer-discount",
+  "vers": [
+   "2.18.0",
+   "2.18.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-31114",
+  "slug": "",
+  "vers": [
+   "3.2.5",
+   "3.2.5",
+   "3.2.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-3673",
+  "slug": "web-directory-free",
+  "vers": [
+   "1.7.3",
+   "1.7.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-43998",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-49328-exploit",
+  "slug": "rest-api-fns",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-49653",
+  "slug": "",
+  "vers": [
+   "1.2",
+   "1.2",
+   "1.2"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-49668",
+  "slug": "verbalize-wp",
+  "vers": [
+   "1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-50492",
+  "slug": "",
+  "vers": [
+   "1.1",
+   "1.1",
+   "1.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-50498",
+  "slug": "wp-query-console",
+  "vers": [],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-51788",
+  "slug": "noveldesign-store-directory",
+  "vers": [
+   "4.3.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-51793",
+  "slug": "",
+  "vers": [
+   "3.8115",
+   "3.8115.",
+   "3.8115"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-52375",
+  "slug": "datasets-manager-by-arttia-creative",
+  "vers": [
+   "1.5",
+   "1.5",
+   "1.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-52380-Exploit",
+  "slug": "picsmize",
+  "vers": [
+   "1.0.0",
+   "1.0.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-52402",
+  "slug": "exclusive-content-password-protect",
+  "vers": [
+   "1.1.0",
+   "1.1.0.",
+   "1.1.0"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-54262",
+  "slug": "import-export-for-woocommerce",
+  "vers": [],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-54363-Exploit",
+  "slug": "wp-nssuser-register",
+  "vers": [
+   "1.0.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-54369-PoC",
+  "slug": "ai-site-builder",
+  "vers": [
+   "1.0.2",
+   "1.0.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-56071",
+  "slug": "",
+  "vers": [
+   "2.0",
+   "2.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-56249",
+  "slug": "wpmastertoolkit",
+  "vers": [
+   "1.13.1"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-56264",
+  "slug": "acf-city-selector",
+  "vers": [
+   "1.14.0",
+   "1.14.0",
+   "1.14.0"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-6132",
+  "slug": "",
+  "vers": [
+   "1.2.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-6244",
+  "slug": "pz-frontend-manager",
+  "vers": [
+   "1.0.5",
+   "1.0.5",
+   "1.0.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-6366-PoC",
+  "slug": "profile-builder",
+  "vers": [
+   "3.11.8",
+   "3.11.8"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-6460",
+  "slug": "tradedoubler-affiliate-tracker",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-7135",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-7985-PoC",
+  "slug": "fileorganizer",
+  "vers": [
+   "1.0.9",
+   "1.0.9"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9047-Exploit",
+  "slug": "wp-file-upload",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9234",
+  "slug": "gutenkit-blocks-addon",
+  "vers": [
+   "2.1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9593-Exploit",
+  "slug": "time-clock",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9698",
+  "slug": "crafthemes-demo-import",
+  "vers": [
+   "3.3",
+   "3.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9707-Poc",
+  "slug": "hunk-companion",
+  "vers": [
+   "1.8.4"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-9756",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9932-POC",
+  "slug": "wux-blog-editor",
+  "vers": [
+   "3.0.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2024-9933",
+  "slug": "watchtowerhq",
+  "vers": [],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2024-9935",
+  "slug": "pdf-generator-addon-for-elementor-page-builder",
+  "vers": [
+   "1.7.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-10041",
+  "slug": "flex-qr-code-generator",
+  "vers": [
+   "1.2.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-11170",
+  "slug": "cpi-wp-migration",
+  "vers": [
+   "1.0.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-11749",
+  "slug": "",
+  "vers": [
+   "3.1.3",
+   "3.1.3",
+   "3.1.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-12539",
+  "slug": "tnc-toolbox",
+  "vers": [
+   "1.4.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-12674",
+  "slug": "",
+  "vers": [
+   "1.8.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-1304",
+  "slug": "",
+  "vers": [
+   "0.2.5.1",
+   "0.2.5.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-1306",
+  "slug": "",
+  "vers": [
+   "1.8.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-1307",
+  "slug": "",
+  "vers": [
+   "1.8.4.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-13342",
+  "slug": "",
+  "vers": [
+   "3.28.20",
+   "3.28.20"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-13390",
+  "slug": "unknown",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-14156",
+  "slug": "",
+  "vers": [
+   "1.0.5.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-14364",
+  "slug": "",
+  "vers": [
+   "2.0.8",
+   "2.0.8"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-14440",
+  "slug": "",
+  "vers": [
+   "2.4.01",
+   "2.4.01"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-15030",
+  "slug": "unknown",
+  "vers": [
+   "3.15.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-15403",
+  "slug": "unknown",
+  "vers": [
+   "6.0.7.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-15521",
+  "slug": "",
+  "vers": [
+   "3.5.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-1639",
+  "slug": "pro-addons-for-elementor",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-2005",
+  "slug": "",
+  "vers": [
+   "3.2.32"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-2249",
+  "slug": "soj-soundslides",
+  "vers": [
+   "1.2.2",
+   "1.2.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-2266",
+  "slug": "checkout-mestres-wp",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-2294",
+  "slug": "kubio",
+  "vers": [
+   "2.5.1",
+   "2.5.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-23922",
+  "slug": "",
+  "vers": [
+   "1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-23942-poc",
+  "slug": "wp-load-gallery",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-25101",
+  "slug": "",
+  "vers": [
+   "1.0.7",
+   "1.0.7",
+   "1.0.7"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-2563",
+  "slug": "",
+  "vers": [
+   "4.1.2",
+   "4.1.2",
+   "4.1.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-26892",
+  "slug": "",
+  "vers": [
+   "2.2",
+   "2.2",
+   "2.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-2807",
+  "slug": "",
+  "vers": [
+   "1.4.64",
+   "1.4.64"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-28915",
+  "slug": "themeegg-toolkit",
+  "vers": [
+   "1.2.9",
+   "1.2.9"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-29009",
+  "slug": "",
+  "vers": [
+   "1.2.3",
+   "1.2.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-30772",
+  "slug": "",
+  "vers": [
+   "3.0.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-30911",
+  "slug": "rometheme-for-elementor",
+  "vers": [
+   "1.5.4",
+   "1.5.4",
+   "1.5.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-3102",
+  "slug": "suretriggers",
+  "vers": [
+   "1.0.78",
+   "1.0.78"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-31033",
+  "slug": "",
+  "vers": [
+   "1.2",
+   "1.2",
+   "1.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32118",
+  "slug": "cmp-premium-themes",
+  "vers": [
+   "4.1.13",
+   "4.1.13",
+   "4.1.13"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32140",
+  "slug": "",
+  "vers": [
+   "1.3.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32206",
+  "slug": "",
+  "vers": [
+   "1.0.2",
+   "1.0.2",
+   "1.0.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32579",
+  "slug": "",
+  "vers": [
+   "1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32583",
+  "slug": "",
+  "vers": [
+   "2.4.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32641",
+  "slug": "",
+  "vers": [
+   "1.1.5",
+   "1.1.5",
+   "1.1.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-32682",
+  "slug": "",
+  "vers": [
+   "8.5.34",
+   "8.5.34"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-3604",
+  "slug": "",
+  "vers": [
+   "2.2.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-3605",
+  "slug": "",
+  "vers": [
+   "1.0.7",
+   "1.0.7"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-3776",
+  "slug": "verification-sms-targetsms",
+  "vers": [
+   "1.5",
+   "1.5",
+   "1.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-39401",
+  "slug": "",
+  "vers": [
+   "44.0",
+   "44.0"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2025-39436",
+  "slug": "idraw",
+  "vers": [],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2025-39459",
+  "slug": "",
+  "vers": [
+   "3.5.2",
+   "3.5.2",
+   "3.5.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-39538",
+  "slug": "",
+  "vers": [
+   "3.3.9.3",
+   "3.3.9.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-39596",
+  "slug": "",
+  "vers": [
+   "1.2.8"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-39601",
+  "slug": "",
+  "vers": [
+   "2.4.1",
+   "2.4.1",
+   "2.4.1"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2025-4190",
+  "slug": "",
+  "vers": [
+   "1.2",
+   "1.2",
+   "1.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-4334",
+  "slug": "",
+  "vers": [
+   "6.3",
+   "6.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-4631",
+  "slug": "profitori",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-47539",
+  "slug": "",
+  "vers": [
+   "4.0.26",
+   "4.0.26"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-47646",
+  "slug": "",
+  "vers": [
+   "1.12",
+   "1.12"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-4796",
+  "slug": "",
+  "vers": [
+   "4.0.34",
+   "4.0.34",
+   "4.0.34"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-48129",
+  "slug": "",
+  "vers": [
+   "2.4.37"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-48148",
+  "slug": "",
+  "vers": [
+   "14.4.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-49029",
+  "slug": "custom-login-and-signup-widget",
+  "vers": [
+   "1.0",
+   "1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-49388",
+  "slug": "",
+  "vers": [
+   "2.0.7",
+   "2.0.7"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-49901",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-5287",
+  "slug": "",
+  "vers": [
+   "1.0.0",
+   "1.0.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-5288",
+  "slug": "import-export-with-custom-rest-api",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-5304",
+  "slug": "project-notebooks",
+  "vers": [
+   "1.1.3",
+   "1.1.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-53580",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-5394",
+  "slug": "shell_plugin",
+  "vers": [
+   "7.8.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-5701",
+  "slug": "hypercomments",
+  "vers": [
+   "1.2.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-5961",
+  "slug": "wpvivid-backuprestore",
+  "vers": [
+   "0.9.116"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-6058",
+  "slug": "wpbookit",
+  "vers": [
+   "1.0.4",
+   "1.0.4",
+   "1.0.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-6389",
+  "slug": "",
+  "vers": [
+   "8.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-6440",
+  "slug": "wc-designer-pro",
+  "vers": [
+   "1.9.26"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-6758",
+  "slug": "",
+  "vers": [
+   "3.6",
+   "3.6."
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-68001",
+  "slug": "",
+  "vers": [
+   "2.1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-68860",
+  "slug": "",
+  "vers": [
+   "1.4.2",
+   "1.4.2",
+   "1.4.2"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ },
+ {
+  "cve": "CVE-2025-6934",
+  "slug": "opal-estate-pro",
+  "vers": [
+   "1.7.5"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-7340",
+  "slug": "",
+  "vers": [
+   "2.2.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-7401",
+  "slug": "age-restriction",
+  "vers": [
+   "3.0.2",
+   "3.0.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-7441",
+  "slug": "",
+  "vers": [
+   "1.0.42",
+   "1.0.42"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-7955",
+  "slug": "unknown",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-8359",
+  "slug": "",
+  "vers": [
+   "6.0.9",
+   "6.0.9"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-8570",
+  "slug": "",
+  "vers": [
+   "2.1.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-8625",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-8723",
+  "slug": "",
+  "vers": [
+   "1.5.6",
+   "1.5.6",
+   "1.5.6"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-9209",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2025-9286",
+  "slug": "appy-pie-connect-for-woocommerce",
+  "vers": [
+   "1.1.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-0920-",
+  "slug": "",
+  "vers": [
+   "1.5.6.3"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-10818",
+  "slug": "wpforms",
+  "vers": [
+   "1.10.1.1",
+   "1.10.1.1",
+   "1.10.1.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-114509",
+  "slug": "",
+  "vers": [],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-120209",
+  "slug": "",
+  "vers": [
+   "1.7.1"
+  ],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-12416-CVE-2026-12417",
+  "slug": "",
+  "vers": [
+   "1.0.0",
+   "1.0.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-124450",
+  "slug": "",
+  "vers": [
+   "8.3.0",
+   "8.2.0"
+  ],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-1357",
+  "slug": "",
+  "vers": [
+   "0.9.123"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-13714",
+  "slug": "",
+  "vers": [
+   "5.2.0",
+   "5.2.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-1405",
+  "slug": "",
+  "vers": [
+   "1.0.5",
+   "1.0.5."
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-14894",
+  "slug": "",
+  "vers": [
+   "4.2.1"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-1492",
+  "slug": "",
+  "vers": [
+   "5.1.2",
+   "5.1.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-1555",
+  "slug": "",
+  "vers": [
+   "1.2024"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-15981",
+  "slug": "miniorange-saml-20-single-sign-on",
+  "vers": [
+   "5.4.4",
+   "5.4.4",
+   "5.4.4"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-18366",
+  "slug": "events-manager",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-1937",
+  "slug": "",
+  "vers": [
+   "4.3.2",
+   "4.3.2"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-20182",
+  "slug": "",
+  "vers": [],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-2631",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-27542-CVE-2026-27540-",
+  "slug": "",
+  "vers": [],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-3891",
+  "slug": "payment-gateway-pix-for-woocommerce",
+  "vers": [
+   "1.5.0",
+   "1.5.0"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-39987",
+  "slug": "",
+  "vers": [],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-4484",
+  "slug": "",
+  "vers": [
+   "2.1.6"
+  ],
+  "nonwp": false,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-47668",
+  "slug": "",
+  "vers": [
+   "7.1.8",
+   "7.1.8"
+  ],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-77647",
+  "slug": "",
+  "vers": [
+   "4.4.20",
+   "4.4.20",
+   "4.4.20"
+  ],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-91097-CVE-2026-91106",
+  "slug": "",
+  "vers": [
+   "3.26.6"
+  ],
+  "nonwp": true,
+  "auth": "auth"
+ },
+ {
+  "cve": "CVE-2026-96451",
+  "slug": "ultimate-member",
+  "vers": [
+   "2.13.1"
+  ],
+  "nonwp": false,
+  "auth": "unauth"
+ }
+]

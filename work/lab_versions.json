@@ -1,0 +1,290 @@
+[
+ {
+  "cve": "CVE-2020-36842",
+  "slug": "wpvivid-backuprestore",
+  "versions": [
+   "0.9.35",
+   "0.9.3"
+  ]
+ },
+ {
+  "cve": "CVE-2023-47668",
+  "slug": "restrict-content",
+  "versions": [
+   "3.2.7"
+  ]
+ },
+ {
+  "cve": "CVE-2023-51409",
+  "slug": "ai-engine",
+  "versions": [
+   "1.9.98"
+  ]
+ },
+ {
+  "cve": "CVE-2024-0235-PoC",
+  "slug": "eventon-lite",
+  "versions": [
+   "4.5.5",
+   "2.2.7"
+  ]
+ },
+ {
+  "cve": "CVE-2024-10124-Poc",
+  "slug": "vayu-blocks",
+  "versions": []
+ },
+ {
+  "cve": "CVE-2024-10629",
+  "slug": "gpx-viewer",
+  "versions": [
+   "2.2.8",
+   "3.1"
+  ]
+ },
+ {
+  "cve": "CVE-2024-10924-Exploit",
+  "slug": "really-simple-ssl",
+  "versions": [
+   "9.0.0",
+   "9.1.1.1"
+  ]
+ },
+ {
+  "cve": "CVE-2024-11972-PoC",
+  "slug": "hunk-companion",
+  "versions": [
+   "1.9.0"
+  ]
+ },
+ {
+  "cve": "CVE-2024-12558-exploit",
+  "slug": "wp-base-booking-of-appointments-services-and-events",
+  "versions": [
+   "4.9.2"
+  ]
+ },
+ {
+  "cve": "CVE-2024-12849-Poc",
+  "slug": "error-log-viewer-wp",
+  "versions": [
+   "1.0.1.3"
+  ]
+ },
+ {
+  "cve": "CVE-2024-30485",
+  "slug": "finale-woocommerce-sales-countdown-timer-discount",
+  "versions": [
+   "2.18.0"
+  ]
+ },
+ {
+  "cve": "CVE-2024-3673",
+  "slug": "web-directory-free",
+  "versions": [
+   "1.7.3",
+   "1.7.2"
+  ]
+ },
+ {
+  "cve": "CVE-2024-54262",
+  "slug": "import-export-for-woocommerce",
+  "versions": [
+   "1.5"
+  ]
+ },
+ {
+  "cve": "CVE-2024-56249",
+  "slug": "wpmastertoolkit",
+  "versions": [
+   "1.13.1",
+   "1131"
+  ]
+ },
+ {
+  "cve": "CVE-2024-56264",
+  "slug": "acf-city-selector",
+  "versions": [
+   "1.14.0"
+  ]
+ },
+ {
+  "cve": "CVE-2024-6366-PoC",
+  "slug": "profile-builder",
+  "versions": [
+   "3.11.8",
+   "3.11.7"
+  ]
+ },
+ {
+  "cve": "CVE-2024-6460",
+  "slug": "tradedoubler-affiliate-tracker",
+  "versions": [
+   "2.0.22"
+  ]
+ },
+ {
+  "cve": "CVE-2024-7985-PoC",
+  "slug": "fileorganizer",
+  "versions": [
+   "1.0.9"
+  ]
+ },
+ {
+  "cve": "CVE-2024-9047-Exploit",
+  "slug": "wp-file-upload",
+  "versions": [
+   "192.168.1.100"
+  ]
+ },
+ {
+  "cve": "CVE-2024-9234",
+  "slug": "gutenkit-blocks-addon",
+  "versions": [
+   "2.1.0"
+  ]
+ },
+ {
+  "cve": "CVE-2024-9593-Exploit",
+  "slug": "time-clock",
+  "versions": []
+ },
+ {
+  "cve": "CVE-2024-9698",
+  "slug": "crafthemes-demo-import",
+  "versions": [
+   "3.3"
+  ]
+ },
+ {
+  "cve": "CVE-2024-9707-Poc",
+  "slug": "hunk-companion",
+  "versions": [
+   "1.8.4"
+  ]
+ },
+ {
+  "cve": "CVE-2024-9933",
+  "slug": "watchtowerhq",
+  "versions": [
+   "3.10.1"
+  ]
+ },
+ {
+  "cve": "CVE-2024-9935",
+  "slug": "pdf-generator-addon-for-elementor-page-builder",
+  "versions": [
+   "1.7.5"
+  ]
+ },
+ {
+  "cve": "CVE-2025-10041",
+  "slug": "flex-qr-code-generator",
+  "versions": [
+   "1.2.5"
+  ]
+ },
+ {
+  "cve": "CVE-2025-12539",
+  "slug": "tnc-toolbox",
+  "versions": [
+   "1.4.2"
+  ]
+ },
+ {
+  "cve": "CVE-2025-1639",
+  "slug": "pro-addons-for-elementor",
+  "versions": [
+   "1.6.0"
+  ]
+ },
+ {
+  "cve": "CVE-2025-30911",
+  "slug": "rometheme-for-elementor",
+  "versions": [
+   "1.5.4"
+  ]
+ },
+ {
+  "cve": "CVE-2025-3102",
+  "slug": "suretriggers",
+  "versions": [
+   "1.0.78"
+  ]
+ },
+ {
+  "cve": "CVE-2025-3604",
+  "slug": "flynax-bridge",
+  "versions": [
+   "2.2.0"
+  ]
+ },
+ {
+  "cve": "CVE-2025-5304",
+  "slug": "project-notebooks",
+  "versions": [
+   "1.1.3",
+   "1.0.0"
+  ]
+ },
+ {
+  "cve": "CVE-2025-5961",
+  "slug": "wpvivid-backuprestore",
+  "versions": [
+   "0.9.116"
+  ]
+ },
+ {
+  "cve": "CVE-2025-6058",
+  "slug": "wpbookit",
+  "versions": [
+   "1.0.4"
+  ]
+ },
+ {
+  "cve": "CVE-2025-9286",
+  "slug": "appy-pie-connect-for-woocommerce",
+  "versions": [
+   "1.1.2"
+  ]
+ },
+ {
+  "cve": "CVE-2026-10818",
+  "slug": "wpforms-lite",
+  "versions": [
+   "1.10.1.1"
+  ]
+ },
+ {
+  "cve": "CVE-2026-15981",
+  "slug": "miniorange-saml-20-single-sign-on",
+  "versions": [
+   "5.4.4",
+   "1.0"
+  ]
+ },
+ {
+  "cve": "CVE-2026-18366",
+  "slug": "events-manager",
+  "versions": [
+   "100000",
+   "1.0",
+   "7.4.1"
+  ]
+ },
+ {
+  "cve": "CVE-2026-3891",
+  "slug": "payment-gateway-pix-for-woocommerce",
+  "versions": [
+   "1.5.0"
+  ]
+ },
+ {
+  "cve": "CVE-2026-96451",
+  "slug": "ultimate-member",
+  "versions": [
+   "2.13.1",
+   "20"
+  ]
+ }
+]

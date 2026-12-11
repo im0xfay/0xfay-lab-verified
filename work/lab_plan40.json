@@ -1,0 +1,162 @@
+[
+ {
+  "cve": "CVE-2020-36842",
+  "slug": "wpvivid-backuprestore"
+ },
+ {
+  "cve": "CVE-2023-47668",
+  "slug": "restrict-content"
+ },
+ {
+  "cve": "CVE-2023-51409",
+  "slug": "ai-engine"
+ },
+ {
+  "cve": "CVE-2024-0235-PoC",
+  "slug": "eventon-lite"
+ },
+ {
+  "cve": "CVE-2024-10124-Poc",
+  "slug": "vayu-blocks"
+ },
+ {
+  "cve": "CVE-2024-10629",
+  "slug": "gpx-viewer"
+ },
+ {
+  "cve": "CVE-2024-10924-Exploit",
+  "slug": "really-simple-ssl"
+ },
+ {
+  "cve": "CVE-2024-11972-PoC",
+  "slug": "hunk-companion"
+ },
+ {
+  "cve": "CVE-2024-12558-exploit",
+  "slug": "wp-base-booking-of-appointments-services-and-events"
+ },
+ {
+  "cve": "CVE-2024-12849-Poc",
+  "slug": "error-log-viewer-wp"
+ },
+ {
+  "cve": "CVE-2024-30485",
+  "slug": "finale-woocommerce-sales-countdown-timer-discount"
+ },
+ {
+  "cve": "CVE-2024-3673",
+  "slug": "web-directory-free"
+ },
+ {
+  "cve": "CVE-2024-54262",
+  "slug": "import-export-for-woocommerce"
+ },
+ {
+  "cve": "CVE-2024-56249",
+  "slug": "wpmastertoolkit"
+ },
+ {
+  "cve": "CVE-2024-56264",
+  "slug": "acf-city-selector"
+ },
+ {
+  "cve": "CVE-2024-6366-PoC",
+  "slug": "profile-builder"
+ },
+ {
+  "cve": "CVE-2024-6460",
+  "slug": "tradedoubler-affiliate-tracker"
+ },
+ {
+  "cve": "CVE-2024-7985-PoC",
+  "slug": "fileorganizer"
+ },
+ {
+  "cve": "CVE-2024-9047-Exploit",
+  "slug": "wp-file-upload"
+ },
+ {
+  "cve": "CVE-2024-9234",
+  "slug": "gutenkit-blocks-addon"
+ },
+ {
+  "cve": "CVE-2024-9593-Exploit",
+  "slug": "time-clock"
+ },
+ {
+  "cve": "CVE-2024-9698",
+  "slug": "crafthemes-demo-import"
+ },
+ {
+  "cve": "CVE-2024-9707-Poc",
+  "slug": "hunk-companion"
+ },
+ {
+  "cve": "CVE-2024-9933",
+  "slug": "watchtowerhq"
+ },
+ {
+  "cve": "CVE-2024-9935",
+  "slug": "pdf-generator-addon-for-elementor-page-builder"
+ },
+ {
+  "cve": "CVE-2025-10041",
+  "slug": "flex-qr-code-generator"
+ },
+ {
+  "cve": "CVE-2025-12539",
+  "slug": "tnc-toolbox"
+ },
+ {
+  "cve": "CVE-2025-1639",
+  "slug": "pro-addons-for-elementor"
+ },
+ {
+  "cve": "CVE-2025-30911",
+  "slug": "rometheme-for-elementor"
+ },
+ {
+  "cve": "CVE-2025-3102",
+  "slug": "suretriggers"
+ },
+ {
+  "cve": "CVE-2025-3604",
+  "slug": "flynax-bridge"
+ },
+ {
+  "cve": "CVE-2025-5304",
+  "slug": "project-notebooks"
+ },
+ {
+  "cve": "CVE-2025-5961",
+  "slug": "wpvivid-backuprestore"
+ },
+ {
+  "cve": "CVE-2025-6058",
+  "slug": "wpbookit"
+ },
+ {
+  "cve": "CVE-2025-9286",
+  "slug": "appy-pie-connect-for-woocommerce"
+ },
+ {
+  "cve": "CVE-2026-10818",
+  "slug": "wpforms-lite"
+ },
+ {
+  "cve": "CVE-2026-15981",
+  "slug": "miniorange-saml-20-single-sign-on"
+ },
+ {
+  "cve": "CVE-2026-18366",
+  "slug": "events-manager"
+ },
+ {
+  "cve": "CVE-2026-3891",
+  "slug": "payment-gateway-pix-for-woocommerce"
+ },
+ {
+  "cve": "CVE-2026-96451",
+  "slug": "ultimate-member"
+ }
+]

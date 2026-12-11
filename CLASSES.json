@@ -1,0 +1,12 @@
+{
+ "arbitrary file upload": 55,
+ "priv escalation": 45,
+ "RCE": 21,
+ "other": 17,
+ "auth bypass": 9,
+ "plugin install": 8,
+ "LFI": 4,
+ "options update": 2,
+ "ATO": 2,
+ "sql injection": 1
+}

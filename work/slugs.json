@@ -1,0 +1,330 @@
+{
+ "CVE-2020-36842": [
+  "wpvivid-backuprestore"
+ ],
+ "CVE-2023-47668": [
+  "restrict-content"
+ ],
+ "CVE-2023-51409": [
+  "ai-engine"
+ ],
+ "CVE-2024-0235-PoC": [
+  "eventon-lite"
+ ],
+ "CVE-2024-10124-Poc": [
+  "vayu-blocks"
+ ],
+ "CVE-2024-10578": [
+  "shell1"
+ ],
+ "CVE-2024-10586-Poc": [
+  "debug-tool"
+ ],
+ "CVE-2024-10629": [
+  "gpx-viewer"
+ ],
+ "CVE-2024-10673": [],
+ "CVE-2024-10674": [],
+ "CVE-2024-10924-Exploit": [
+  "really-simple-ssl"
+ ],
+ "CVE-2024-11972-PoC": [
+  "hunk-companion"
+ ],
+ "CVE-2024-12209": [],
+ "CVE-2024-12252": [
+  "seo-beginner-auto-post"
+ ],
+ "CVE-2024-1247-PoC": [
+  "post-saint"
+ ],
+ "CVE-2024-12542-PoC": [
+  "linkid"
+ ],
+ "CVE-2024-12558-exploit": [
+  "wp-base-booking-of-appointments-services-and-events"
+ ],
+ "CVE-2024-12849-Poc": [
+  "error-log-viewer-wp"
+ ],
+ "CVE-2024-25092": [
+  "woo-thank-you-page-nextmove-lite"
+ ],
+ "CVE-2024-2667-Poc": [],
+ "CVE-2024-30485": [
+  "finale-woocommerce-sales-countdown-timer-discount"
+ ],
+ "CVE-2024-31114": [],
+ "CVE-2024-3673": [
+  "web-directory-free"
+ ],
+ "CVE-2024-43998": [],
+ "CVE-2024-49328-exploit": [
+  "rest-api-fns"
+ ],
+ "CVE-2024-49653": [],
+ "CVE-2024-49668": [
+  "verbalize-wp"
+ ],
+ "CVE-2024-50492": [],
+ "CVE-2024-50498": [
+  "wp-query-console"
+ ],
+ "CVE-2024-51788": [
+  "noveldesign-store-directory"
+ ],
+ "CVE-2024-51793": [],
+ "CVE-2024-52375": [
+  "datasets-manager-by-arttia-creative"
+ ],
+ "CVE-2024-52380-Exploit": [
+  "picsmize"
+ ],
+ "CVE-2024-52402": [
+  "exclusive-content-password-protect"
+ ],
+ "CVE-2024-54262": [
+  "import-export-for-woocommerce"
+ ],
+ "CVE-2024-54363-Exploit": [
+  "wp-nssuser-register"
+ ],
+ "CVE-2024-54369-PoC": [
+  "ai-site-builder"
+ ],
+ "CVE-2024-56071": [],
+ "CVE-2024-56249": [
+  "wpmastertoolkit"
+ ],
+ "CVE-2024-56264": [
+  "acf-city-selector"
+ ],
+ "CVE-2024-6132": [],
+ "CVE-2024-6244": [
+  "pz-frontend-manager"
+ ],
+ "CVE-2024-6366-PoC": [
+  "profile-builder"
+ ],
+ "CVE-2024-6460": [
+  "tradedoubler-affiliate-tracker"
+ ],
+ "CVE-2024-7135": [],
+ "CVE-2024-7985-PoC": [
+  "fileorganizer"
+ ],
+ "CVE-2024-9047-Exploit": [
+  "wp-file-upload"
+ ],
+ "CVE-2024-9234": [
+  "gutenkit-blocks-addon",
+  "popularis-extra"
+ ],
+ "CVE-2024-9593-Exploit": [
+  "time-clock"
+ ],
+ "CVE-2024-9698": [
+  "crafthemes-demo-import"
+ ],
+ "CVE-2024-9707-Poc": [
+  "hunk-companion"
+ ],
+ "CVE-2024-9756": [],
+ "CVE-2024-9932-POC": [
+  "wux-blog-editor"
+ ],
+ "CVE-2024-9933": [
+  "watchtowerhq"
+ ],
+ "CVE-2024-9935": [
+  "pdf-generator-addon-for-elementor-page-builder"
+ ],
+ "CVE-2025-10041": [
+  "flex-qr-code-generator"
+ ],
+ "CVE-2025-11170": [
+  "cpi-wp-migration"
+ ],
+ "CVE-2025-11749": [],
+ "CVE-2025-12539": [
+  "tnc-toolbox"
+ ],
+ "CVE-2025-12674": [],
+ "CVE-2025-1304": [],
+ "CVE-2025-1306": [
+  "shell"
+ ],
+ "CVE-2025-1307": [
+  "shell",
+  "u"
+ ],
+ "CVE-2025-13342": [],
+ "CVE-2025-13390": [
+  "unknown"
+ ],
+ "CVE-2025-14156": [],
+ "CVE-2025-14364": [],
+ "CVE-2025-14440": [],
+ "CVE-2025-15030": [
+  "unknown"
+ ],
+ "CVE-2025-15403": [
+  "unknown"
+ ],
+ "CVE-2025-15521": [],
+ "CVE-2025-1639": [
+  "pro-addons-for-elementor"
+ ],
+ "CVE-2025-2005": [],
+ "CVE-2025-2249": [
+  "soj-soundslides"
+ ],
+ "CVE-2025-2266": [
+  "checkout-mestres-wp"
+ ],
+ "CVE-2025-2294": [
+  "kubio"
+ ],
+ "CVE-2025-23922": [],
+ "CVE-2025-23942-poc": [
+  "wp-load-gallery"
+ ],
+ "CVE-2025-25101": [],
+ "CVE-2025-2563": [],
+ "CVE-2025-26892": [],
+ "CVE-2025-2807": [],
+ "CVE-2025-28915": [
+  "themeegg-toolkit"
+ ],
+ "CVE-2025-29009": [],
+ "CVE-2025-30772": [],
+ "CVE-2025-30911": [
+  "rometheme-for-elementor"
+ ],
+ "CVE-2025-3102": [
+  "suretriggers"
+ ],
+ "CVE-2025-31033": [],
+ "CVE-2025-32118": [
+  "cmp-premium-themes"
+ ],
+ "CVE-2025-32140": [],
+ "CVE-2025-32206": [],
+ "CVE-2025-32579": [],
+ "CVE-2025-32583": [],
+ "CVE-2025-32641": [],
+ "CVE-2025-32682": [],
+ "CVE-2025-3604": [
+  "flynax-bridge"
+ ],
+ "CVE-2025-3605": [],
+ "CVE-2025-3776": [
+  "verification-sms-targetsms"
+ ],
+ "CVE-2025-39401": [],
+ "CVE-2025-39436": [
+  "idraw"
+ ],
+ "CVE-2025-39459": [],
+ "CVE-2025-39538": [],
+ "CVE-2025-39596": [],
+ "CVE-2025-39601": [],
+ "CVE-2025-4190": [],
+ "CVE-2025-4334": [],
+ "CVE-2025-4631": [
+  "profitori"
+ ],
+ "CVE-2025-47539": [],
+ "CVE-2025-47646": [],
+ "CVE-2025-4796": [],
+ "CVE-2025-48129": [],
+ "CVE-2025-48148": [],
+ "CVE-2025-49029": [
+  "custom-login-and-signup-widget"
+ ],
+ "CVE-2025-49388": [],
+ "CVE-2025-49901": [],
+ "CVE-2025-5287": [],
+ "CVE-2025-5288": [
+  "import-export-with-custom-rest-api"
+ ],
+ "CVE-2025-5304": [
+  "project-notebooks"
+ ],
+ "CVE-2025-53580": [],
+ "CVE-2025-5394": [
+  "shell_plugin"
+ ],
+ "CVE-2025-5701": [
+  "hypercomments"
+ ],
+ "CVE-2025-5961": [
+  "wpvivid-backuprestore"
+ ],
+ "CVE-2025-6058": [
+  "wpbookit"
+ ],
+ "CVE-2025-6389": [],
+ "CVE-2025-6440": [
+  "wc-designer-pro"
+ ],
+ "CVE-2025-6758": [],
+ "CVE-2025-68001": [],
+ "CVE-2025-68860": [],
+ "CVE-2025-6934": [
+  "opal-estate-pro"
+ ],
+ "CVE-2025-7340": [],
+ "CVE-2025-7401": [
+  "age-restriction"
+ ],
+ "CVE-2025-7441": [],
+ "CVE-2025-7955": [
+  "unknown"
+ ],
+ "CVE-2025-8359": [],
+ "CVE-2025-8570": [],
+ "CVE-2025-8625": [],
+ "CVE-2025-8723": [],
+ "CVE-2025-9209": [],
+ "CVE-2025-9286": [
+  "appy-pie-connect-for-woocommerce"
+ ],
+ "CVE-2026-0920-": [],
+ "CVE-2026-10818": [
+  "wpforms",
+  "wpforms-lite"
+ ],
+ "CVE-2026-114509": [],
+ "CVE-2026-120209": [],
+ "CVE-2026-12416-CVE-2026-12417": [],
+ "CVE-2026-124450": [],
+ "CVE-2026-1357": [],
+ "CVE-2026-13714": [],
+ "CVE-2026-1405": [],
+ "CVE-2026-14894": [],
+ "CVE-2026-1492": [],
+ "CVE-2026-1555": [],
+ "CVE-2026-15981": [
+  "miniorange-saml-20-single-sign-on",
+  "nxproof"
+ ],
+ "CVE-2026-18366": [
+  "events-manager"
+ ],
+ "CVE-2026-1937": [],
+ "CVE-2026-20182": [],
+ "CVE-2026-2631": [],
+ "CVE-2026-27542-CVE-2026-27540-": [],
+ "CVE-2026-3891": [
+  "payment-gateway-pix-for-woocommerce"
+ ],
+ "CVE-2026-39987": [],
+ "CVE-2026-4484": [],
+ "CVE-2026-47668": [],
+ "CVE-2026-77647": [],
+ "CVE-2026-91097-CVE-2026-91106": [],
+ "CVE-2026-96451": [
+  "ultimate-member"
+ ]
+}

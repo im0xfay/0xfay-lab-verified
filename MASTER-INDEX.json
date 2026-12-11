@@ -1,0 +1,12 @@
+{
+ "fankh": {
+  "total": 8777,
+  "ok": 8776
+ },
+ "source_pocs": {
+  "total": 164,
+  "tier_A": 1,
+  "tier_B": 151,
+  "tier_B_readme": 12
+ }
+}
